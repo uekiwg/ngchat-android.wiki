@@ -1,1 +1,1 @@
-Welcome to the ngchat-android wiki!
+[ngchat](https://github.com/uekiwg/ngchat/wiki) と連携するAndroidアプリ 
